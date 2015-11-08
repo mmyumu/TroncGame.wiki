@@ -4,4 +4,6 @@ Sommaire :
 
 [Brainstorming](brainstorming)  idées en vrac, etc ...
 
-[Cahier des charges](Cahier-des-charges)
+[Présentation](Présentation)
+
+
