@@ -1,0 +1,1 @@
+La partie graphisme (animations, dessins préparatoires, modeles de personnages, décors, objets, etc..)
