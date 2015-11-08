@@ -1,0 +1,1 @@
+les détails technique du développement
