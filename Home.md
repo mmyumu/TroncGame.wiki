@@ -4,4 +4,4 @@ Sommaire :
 
 [Brainstorming](brainstorming)
 
-[Cahier des charges](brainstorming)
+[Cahier des charges](Cahier-des-charges)
