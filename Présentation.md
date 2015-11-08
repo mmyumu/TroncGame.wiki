@@ -1,4 +1,3 @@
-# Présentation
 
 ## 1. Description du jeu
 le jeu est un overworld type Final Fantasy 
