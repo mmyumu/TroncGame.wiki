@@ -1,5 +1,8 @@
 Welcome to the TroncGame wiki!
 
+Current state of the build: 
+[![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=master)](https://travis-ci.org/mmyumu/TroncGame)
+
 Sommaire :
 
 [Brainstorming](brainstorming) : idées en vrac, etc ...
