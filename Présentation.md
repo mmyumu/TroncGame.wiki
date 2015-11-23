@@ -29,7 +29,8 @@ shin megami tensei
 des robots
 une guerrière en héroïne
 choisir le personnage, puis son métier ? (guerrier, mage, etc...)
-
+Le type de personnage (homme, femme, grand, costaud, vieux etc...) ne définit pas son métier 
+combien d'attaques par personnages ?
 
 ## 7. Décor & lieux
 
