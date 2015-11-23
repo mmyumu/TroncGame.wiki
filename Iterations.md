@@ -9,10 +9,10 @@ Phase 1
 - [ ] faire sprite personnage non joueur 
 - [ ] modeles de données personnage et experience
 - [ ] action quand personnage principal rencontrent adversaire
-- [ ] faire sprites grand PP
-- [ ] faire sprites grand adversaire
-- [ ] action (attaque) PP
-- [ ] action (attaque)adversaire
+  - [ ] faire sprites grand PP
+  - [ ] faire sprites grand adversaire
+  - [ ] action (attaque) PP
+  - [ ] action (attaque)adversaire
 - [ ] systeme experience 
 - [ ] menu lancement partie
 
