@@ -5,7 +5,7 @@ Current state of the build:
 
 Sommaire :
 
-[iterations](iterations) : objectifs par phase et itération
+[Iterations](iterations) : objectifs par phase et itération
 
 
 [Brainstorming](brainstorming) : idées en vrac, etc ...
