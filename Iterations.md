@@ -1,8 +1,8 @@
 Phase 1
-- [ ] faire une map
-- [ ] faire deplacer le personnage dans la map
+- [x] faire une map
+- [x] faire deplacer le personnage dans la map
 - [ ] faire sprite decors
-- [ ] ajout objets et decors non interactifs dans map
+- [x] ajout objets et decors non interactifs dans map
 - [ ] ajout objets et decors interactifs dans map
 - [ ] faire sprite personnage principal (PP)
 - [ ] faire sprite personnage non joueur adversaire
@@ -14,7 +14,7 @@ Phase 1
   - [ ] action (attaque) PP
   - [ ] action (attaque)adversaire
 - [ ] systeme experience 
-- [ ] menu lancement partie
+- [x] menu lancement partie
 
 proposition de phase 2 
 pareil en mieux et rajouter animations des personnages
