@@ -5,6 +5,9 @@ Current state of the build:
 
 Sommaire :
 
+[iterations](iterations) : objectifs par phase et itération
+
+
 [Brainstorming](brainstorming) : idées en vrac, etc ...
 
 [Présentation](Présentation) : présentation du jeu, contexte, histoire, gameplay, etc...
