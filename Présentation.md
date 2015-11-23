@@ -9,6 +9,7 @@ faire un overworld avec differents types de gameplay
 ## 3. But du jeu
 se balader dans la map, "farmer" cad s'entrainer pour gagner du skill et rencontrer et affronter des ennemis.
 pour gagner des niveaux (personnages, armes, sorts, etc...)
+etudier les systemes d'experiences de FF (lequel ?) et diablo
 
 ## 4. Résumé de l'histoire
 proposition : un savant fait ressusciter les pires méchants de l'histoire de l'humanité. Il faut les éliminer tous et détruire la machine à ressusciter du savant.
