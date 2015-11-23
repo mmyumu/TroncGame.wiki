@@ -15,3 +15,6 @@ Phase 1
 * * action (attaque)adversaire
 * systeme experience 
 * menu lancement partie
+
+proposition de phase 2 
+pareil en mieux et rajouter animations des personnages
