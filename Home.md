@@ -1,12 +1,15 @@
 # Welcome to the TroncGame wiki!
 
+
+## Builds :
 **Current state of the build:**
 [![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=master)](https://travis-ci.org/mmyumu/TroncGame)
 
 _Working branch build:_
 [![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=workingBranch)](https://travis-ci.org/mmyumu/TroncGame)
 
-Sommaire :
+
+## Sommaire :
 
 [Iterations](iterations) : objectifs par phase et itération
 
