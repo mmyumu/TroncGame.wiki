@@ -1,7 +1,10 @@
-Welcome to the TroncGame wiki!
+# Welcome to the TroncGame wiki!
 
-Current state of the build: 
+**Current state of the build:**
 [![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=master)](https://travis-ci.org/mmyumu/TroncGame)
+
+_Working branch build:_
+[![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=workingBranch)](https://travis-ci.org/mmyumu/TroncGame)
 
 Sommaire :
 
