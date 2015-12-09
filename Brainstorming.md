@@ -17,3 +17,15 @@ lors des attaques et des dialogues est ce qu'on met un gros plan des personnages
 
 **Vrac**
 * Background interactif pendant les Fights. Des sorts ou objets peuvent activer certaines choses.
+
+
+quelques idées pour scénario jeu.
+La meilleure amie de l 'héroïne serait peut être une princesse parce qu'il faut justifier son enlèvement.
+J'avais pensé à rajouter un concurrent à l’héroïne, en la personne d'un prince (qui veut pecho la jeune fille enlevée du coup)
+ça créerait une dynamique d'affrontements "amicals", de vannes et de parodies.
+
+Et aussi pour inspiration, j'aime beaucoup les histoires de Boulet sur le barbare Yörgl
+elles sont en théorie regroupées içi :
+http://www.bouletcorp.com/?s=yorgl
+
+
