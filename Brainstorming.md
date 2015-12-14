@@ -20,6 +20,7 @@ lors des attaques et des dialogues est ce qu'on met un gros plan des personnages
 * Personnage ennemi qui devient compagnon
 * Un personnage qui ne parle qu'en punchline
 * Un méchant "intelligent" qui raconte un faux plan aux gentils
+* Combat contre un boss "pervers" qui est affaibli en fonction de l'équipement de l'héroïne (sexy ou pas)
 
 quelques idées pour scénario jeu.
 
