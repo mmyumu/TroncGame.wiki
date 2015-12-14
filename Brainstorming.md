@@ -40,6 +40,18 @@ ex : balancer des objets, servir de bouclier humain, porter des objets, des mess
 
 Un dragon ça serait chouette (qui peche les baleines pour se nourrir)
 
+Pour une partie de l'histoire je vois bien un truc du genre :
+Les gentils se font capturer
+Le méchant raconte son plan
+Les gentils se libèrent et essaient de contrecarrer le plan
+Le méchant avait menti, en fait son plan était totalement différent
+Le méchant gagne ? ou réussit au moins quelque chose qui met les gentils dans la mouise
+
+En fait la prophétie ce serait vraiment parodique par exemple :
+le méchant trouve une prophétie qui l'arrange où il doit sacrifier une fille avec les cheveux verts mais en fait il ne sait pas qu'il est daltonien et du coup il enlève une rousse (l'amie de l'héroine qui elle aurait les cheveux verts)
+Ou bien un prophète sort juste une prophétie bidon parce que le méchant lui casse les couilles en insistant
+Ou bien le méchant interprète super mal une prophétie (il faudrait bien l'écrire pour donner des double sens)
+Ce genre de choses
 
 Et aussi pour inspiration, j'aime beaucoup les histoires de Boulet sur le barbare Yörgl
 elles sont en théorie regroupées içi :
