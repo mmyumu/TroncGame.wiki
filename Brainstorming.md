@@ -18,6 +18,8 @@ lors des attaques et des dialogues est ce qu'on met un gros plan des personnages
 **Vrac**
 * Background interactif pendant les Fights. Des sorts ou objets peuvent activer certaines choses.
 * Personnage ennemi qui devient compagnon
+* Un personnage qui ne parle qu'en punchline
+* Un méchant "intelligent" qui raconte un faux plan aux gentils
 
 quelques idées pour scénario jeu.
 
