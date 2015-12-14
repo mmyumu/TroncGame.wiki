@@ -27,9 +27,21 @@ quelques idées pour scénario jeu.
 La meilleure amie de l 'héroïne serait peut être une princesse parce qu'il faut justifier son enlèvement.
 J'avais pensé à rajouter un concurrent à l’héroïne, en la personne d'un prince (qui veut pecho la jeune fille enlevée du coup)
 ça créerait une dynamique d'affrontements "amicals", de vannes et de parodies.
+le concurrent deviendrait un allié avec le temps
+
+proposition titre : wrong quest
+
+héroïne apprend la nouvelle de l’enlèvement pendant qu'elle s’entraîne.
+Son métier c'est guerrière "freelance" ?
+
+son copain par contre n'a aucun lien avec l'art de la guerre. 
+et rejoint l'équipe sans compétences particuliere, et donc pour participer trouver des astuces : 
+ex : balancer des objets, servir de bouclier humain, porter des objets, des messages, desamorcer/gagner le combat par le dialogue, reparer armement etc...
+
+Un dragon ça serait chouette (qui peche les baleines pour se nourrir)
+
 
 Et aussi pour inspiration, j'aime beaucoup les histoires de Boulet sur le barbare Yörgl
 elles sont en théorie regroupées içi :
 http://www.bouletcorp.com/?s=yorgl
-
 
