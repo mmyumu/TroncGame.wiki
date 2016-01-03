@@ -91,3 +91,19 @@ cité dans les nuages
 
 cité des dragons a retrouver ?
 
+ouvrir un passage vers le monde des dragons
+
+diviser l'histoire en 5 chapitres
+
+ajouter des associés au méchant : comptable, avocat, apprenti (en alternance)
+
+syndicat du crime, guilde des voleurs, assassins, mages 
+
+libérer un démon ? un titan ?
+
+combattant a mains nus, force amplifiée par artefact
+
+
+
+
+
