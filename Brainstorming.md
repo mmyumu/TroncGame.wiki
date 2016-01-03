@@ -64,5 +64,30 @@ puis se rend à la taverne et/ou château du roi puis foret
 
 traverser la foret pour rejoindre le "prophète" / druide
 
-foret avec 
+foret avec clans de barbares/voleurs et animaux agressifs
+
+le mechant cherche les X artefacts forgés par le legendaire "ogre forgeron"
+artefacts combinés permettent de  ?
+
+Ajouter aussi un rival au méchant ?
+
+qqchose pour maitriser les/un dragon ?
+
+comment annuler artefact magique ?
+
+amplifier pouvoir artefact 
+
+qqn engage mercenaire/tueur réputé
+
+réveiller le maître des dragons/le dernier capable de parler leur langue ?
+
+donjon avec fausse/mauvaise/pas de princesse
+
+cité dans le désert du style "journey"
+
+aller chercher équipier à la taverne / en stage/formation
+
+cité dans les nuages
+
+cité des dragons a retrouver ?
 
