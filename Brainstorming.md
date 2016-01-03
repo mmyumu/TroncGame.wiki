@@ -9,11 +9,11 @@ jeu multijoueur ?
 
 site web pour présenter et accéder au jeu ?
 
-controle au clavier et gamepad pour version desktop ?
+contrôle au clavier et gamepad pour version desktop ?
 
 clip animation intro
 
-lors des attaques et des dialogues est ce qu'on met un gros plan des personnages pour les dialogues et les noms des attaques ou ça reste vu de loin (vue en 2 de coté qui est differente des deplacements dans l'overworld qui est de haut)
+lors des attaques et des dialogues est ce qu'on met un gros plan des personnages pour les dialogues et les noms des attaques ou ça reste vu de loin (vue en 2 de coté qui est différente des déplacements dans l'overworld qui est de haut)
 
 **Vrac**
 * Background interactif pendant les Fights. Des sorts ou objets peuvent activer certaines choses.
@@ -26,7 +26,7 @@ lors des attaques et des dialogues est ce qu'on met un gros plan des personnages
 quelques idées pour scénario jeu.
 
 La meilleure amie de l 'héroïne serait peut être une princesse parce qu'il faut justifier son enlèvement.
-J'avais pensé à rajouter un concurrent à l’héroïne, en la personne d'un prince (qui veut pecho la jeune fille enlevée du coup)
+J'avais pensé à rajouter un concurrent à l’héroïne, en la personne d'un prince (qui veut pécho la jeune fille enlevée du coup)
 ça créerait une dynamique d'affrontements "amicals", de vannes et de parodies.
 le concurrent deviendrait un allié avec le temps
 
@@ -36,10 +36,10 @@ héroïne apprend la nouvelle de l’enlèvement pendant qu'elle s’entraîne.
 Son métier c'est guerrière "freelance" ?
 
 son copain par contre n'a aucun lien avec l'art de la guerre. 
-et rejoint l'équipe sans compétences particuliere, et donc pour participer trouver des astuces : 
-ex : balancer des objets, servir de bouclier humain, porter des objets, des messages, desamorcer/gagner le combat par le dialogue, reparer armement etc...
+et rejoint l'équipe sans compétences particulière, et donc pour participer trouver des astuces : 
+ex : balancer des objets, servir de bouclier humain, porter des objets, des messages, désamorcer/gagner le combat par le dialogue, réparer armement etc...
 
-Un dragon ça serait chouette (qui peche les baleines pour se nourrir)
+Un dragon ça serait chouette (qui pêche les baleines pour se nourrir)
 
 Pour une partie de l'histoire je vois bien un truc du genre :
 Les gentils se font capturer
@@ -49,12 +49,20 @@ Le méchant avait menti, en fait son plan était totalement différent
 Le méchant gagne ? ou réussit au moins quelque chose qui met les gentils dans la mouise
 
 En fait la prophétie ce serait vraiment parodique par exemple :
-le méchant trouve une prophétie qui l'arrange où il doit sacrifier une fille avec les cheveux verts mais en fait il ne sait pas qu'il est daltonien et du coup il enlève une rousse (l'amie de l'héroine qui elle aurait les cheveux verts)
+le méchant trouve une prophétie qui l'arrange où il doit sacrifier une fille avec les cheveux verts mais en fait il ne sait pas qu'il est daltonien et du coup il enlève une rousse (l'amie de l’héroïne qui elle aurait les cheveux verts)
 Ou bien un prophète sort juste une prophétie bidon parce que le méchant lui casse les couilles en insistant
 Ou bien le méchant interprète super mal une prophétie (il faudrait bien l'écrire pour donner des double sens)
 Ce genre de choses
 
 Et aussi pour inspiration, j'aime beaucoup les histoires de Boulet sur le barbare Yörgl
-elles sont en théorie regroupées içi :
+elles sont en théorie regroupées ici :
 http://www.bouletcorp.com/?s=yorgl
+
+
+salle d'armes/entrainement ou l’héroïne apprend l’enlèvement
+puis se rend à la taverne et/ou château du roi puis foret
+
+traverser la foret pour rejoindre le "prophète" / druide
+
+foret avec 
 
