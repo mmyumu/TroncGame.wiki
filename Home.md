@@ -2,11 +2,11 @@
 
 
 ## Builds :
-**Current state of the build:**
+**Release build:**
 [![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=master)](https://travis-ci.org/mmyumu/TroncGame)
 
-_Working branch build:_
-[![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=workingBranch)](https://travis-ci.org/mmyumu/TroncGame)
+**Development build:**
+[![Build Status](https://travis-ci.org/mmyumu/TroncGame.svg?branch=develop)](https://travis-ci.org/mmyumu/TroncGame)
 
 
 ## Sommaire :
