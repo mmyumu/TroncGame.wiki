@@ -13,6 +13,11 @@ contrôle au clavier et gamepad pour version desktop ?
 
 clip animation intro
 
+inspiration 
+
+ff6 disgaia planescape torment
+
+
 lors des attaques et des dialogues est ce qu'on met un gros plan des personnages pour les dialogues et les noms des attaques ou ça reste vu de loin (vue en 2 de coté qui est différente des déplacements dans l'overworld qui est de haut)
 
 **Vrac**
