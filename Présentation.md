@@ -31,10 +31,10 @@ shin megami tensei
  
 équipe paritaire pour accompagner le personnage principal
 des robots
-Daia, une guerrière en héroïne
-Son copain qui n'est pas un combattant
-Le rival, 
-l'associé du rival (son avocat)
+- Daia, une guerrière en héroïne
+- Son copain qui n'est pas un combattant
+- Le rival, 
+- l'associé du rival (son avocat)
 
 choisir le personnage ? puis son métier ? (guerrier, mage, etc...)
 Le type de personnage (homme, femme, grand, costaud, vieux etc...) ne définit pas son métier 
