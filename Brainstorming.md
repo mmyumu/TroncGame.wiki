@@ -108,6 +108,18 @@ libérer un démon ? un titan ?
 
 combattant a mains nus, force amplifiée par artefact
 
+croiser le rival dans le village
+
+le mage myope a confondu Mirena, la copine de l'heroine avec la princesse (la fille du roi)
+
+passer chez ses parents qui donnent plein d'objets inutiles
+
+passer chez le maitre d'arme 
+
+le mage fait ça pour impressionner une sorcier
+
+rajouter une enquête pour découvrir le kidnappeur (et visite a l'université de la magie)
+
 
 
 
